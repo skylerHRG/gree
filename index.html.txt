@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GreedyUke x Eye Eye Captain</title>
+<style>
+  body { font-family: sans-serif; text-align: center; padding: 60px 20px; background: #fff8ec; color: #14532d; }
+  h1 { font-size: 2.2em; }
+</style>
+</head>
+<body>
+  <h1>GreedyUke x Eye Eye Captain</h1>
+  <p>Free chord books for 20 instruments in 18 languages - coming soon!</p>
+  <p>Subscribe for a yummy cookie!</p>
+</body>
+</html>
